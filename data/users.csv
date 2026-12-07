@@ -1,0 +1,3 @@
+username,password,fullName,email,securityQuestion,securityAnswer
+admin,admin123,Student User,student@vtu.ac.in,What was your first school?,National High School
+Gomini,admin123,Gomini Bennur,gomini@vtu.ac.in,What was your first school?,National High School

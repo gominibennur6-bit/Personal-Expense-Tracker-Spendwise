@@ -1,0 +1,7 @@
+id,username,date,time,source,paymentMethod,description,amount
+INC-1001,Gomini,2026-11-22,10:00,Parents / Allowance,NET_BANKING,Monthly College Allowance,12000.00
+INC-1002,Gomini,2026-11-29,16:30,Freelance Tutoring,UPI,Java Micro-Project Assistance,3500.00
+INC-1003,admin,2026-11-22,10:00,Parents / Allowance,NET_BANKING,Monthly College Allowance,12000.00
+INC-1004,admin,2026-11-29,16:30,Freelance Tutoring,UPI,Java Micro-Project Assistance,3500.00
+INC-1005,abc,2026-11-22,10:00,Parents / Allowance,NET_BANKING,Monthly College Allowance,12000.00
+INC-1006,abc,2026-11-29,16:30,Freelance Tutoring,UPI,Java Micro-Project Assistance,3500.00
